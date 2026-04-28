@@ -1,0 +1,39 @@
+# Python generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+venv/
+.env/
+
+# IDE
+.idea/
+.vscode/
+
+# Database & data files
+data/
+db/
+*.db
+*.sqlite
+*.sqlite3
+
+# LangGraph runtime files
+.langgraph_api/
+langgraph.json
+
+# Environment variables (contains secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
